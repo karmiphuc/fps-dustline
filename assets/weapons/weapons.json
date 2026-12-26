@@ -128,11 +128,11 @@
   ],
   "sightZoom": 6,
   "tris": {
-   "LOD0": 15015,
+   "LOD0": 17191,
    "bolt": 222,
    "charge": 120,
    "mag": 708,
-   "LOD1": 1356,
+   "LOD1": 1428,
    "bolt_LOD1": 24,
    "charge_LOD1": 30,
    "mag_LOD1": 50
@@ -275,7 +275,7 @@
   ],
   "sightZoom": 3,
   "tris": {
-   "LOD0": 11437,
+   "LOD0": 12817,
    "bolt": 212,
    "mag": 3459,
    "LOD1": 982,

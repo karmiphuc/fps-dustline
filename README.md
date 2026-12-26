@@ -27,8 +27,8 @@ In a tank: 1 is the driver with the cannon, 2 the roof gun.
 
 ## Credits and licences
 
-- Walking and jogging, partly: "The 100STYLE Dataset - Ian Mason", CC BY 4.0, changed by us.
-- Running and crouching: the data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
+- Walking, running, standing: "The 100STYLE Dataset - Ian Mason", CC BY 4.0, changed by us.
+- Starts, stops, turns, running: "Open Motion Project by ACCAD/The Ohio State University", CC BY 3.0, changed by us.
 - three.js, MIT licence, (c) three.js authors.
 - All other sources: `ASSETS.md`.
 

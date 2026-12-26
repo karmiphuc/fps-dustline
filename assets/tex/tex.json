@@ -490,5 +490,29 @@
   "metal": 0,
   "px": 1024,
   "src": "made here"
+ },
+ "blockwork": {
+  "size": 2.4,
+  "avg": [
+   0.4808,
+   0.4345,
+   0.3532
+  ],
+  "rough": 0.91,
+  "metal": 0,
+  "px": 1024,
+  "src": "made here"
+ },
+ "clayblock": {
+  "size": 2.4,
+  "avg": [
+   0.4127,
+   0.2632,
+   0.1853
+  ],
+  "rough": 0.91,
+  "metal": 0,
+  "px": 1024,
+  "src": "made here"
  }
 }
