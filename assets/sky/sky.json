@@ -1,0 +1,33 @@
+{
+ "sunAzimuthDeg": 154.96,
+ "sunElevDeg": 40.82,
+ "sunDir": [
+  0.3203,
+  0.6536,
+  -0.6857
+ ],
+ "exposureHint": 0.3277,
+ "bgScale": 1.0131,
+ "skyIrradiance": [
+  0.3592,
+  0.5353,
+  0.8724
+ ],
+ "sunIrradiance": [
+  8.82,
+  8.378,
+  7.8152
+ ],
+ "sunColor": [
+  1.0,
+  0.9499,
+  0.8861
+ ],
+ "sunToSky": 16.15,
+ "horizonColor": [
+  0.4947,
+  0.4733,
+  0.4425
+ ],
+ "note": "equirect, three.js EquirectangularReflectionMapping, no turning needed. sky_2k.hdr: sun cut out, ground below = sunlit sand. sky_bg.webp: sRGB; radiance on the same scale as the hdr = linear value * bgScale. sunIrradiance = on a face turned to the sun, same scale: three DirectionalLight intensity*color with environmentIntensity 1. Source polyhaven:qwantani_afternoon_puresky CC0"
+}

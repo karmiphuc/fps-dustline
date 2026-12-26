@@ -1,0 +1,92 @@
+{
+ "_": {
+  "cell": "frame i: column i % cols, row floor(i/cols), row 0 at the TOP of the picture. Colour sRGB, straight alpha, colour bled under clear pixels. files *_l (linear data stored sRGB-encoded): R light from the right, G from the left, B from the top, A same alpha"
+ },
+ "smoke_puff": {
+  "cols": 8,
+  "rows": 8,
+  "frames": 64,
+  "fps": 24,
+  "light": "smoke_puff_l",
+  "shapes": "4 shapes of 16 frames each, two rows a shape (art/world/puffs.py)",
+  "centre": [
+   0.5,
+   0.46
+  ]
+ },
+ "explosion_fire": {
+  "cols": 8,
+  "rows": 8,
+  "frames": 64,
+  "fps": 30,
+  "data": "explosion_fire_l",
+  "dataNote": "explosion_fire_l: R heat 0..1 (linear, for a black-body ramp in HDR), G smoke light from top, B smoke light from right, A alpha",
+  "centre": [
+   0.5,
+   0.37
+  ],
+  "ground": 0.1
+ },
+ "dust_burst": {
+  "cols": 8,
+  "rows": 8,
+  "frames": 64,
+  "fps": 30,
+  "light": "dust_burst_l",
+  "shapes": "2 bursts of 32 frames each, four rows a burst (art/world/puffs.py)",
+  "centre": [
+   0.5,
+   0.02
+  ],
+  "note": "bottom edge = ground; grey-warm, multiply by ground colour * 1.6"
+ },
+ "fire_loop": {
+  "cols": 8,
+  "rows": 8,
+  "frames": 64,
+  "fps": 30,
+  "loop": true,
+  "centre": [
+   0.5,
+   0.03
+  ],
+  "note": "bottom = burning ground; emissive, multiply up to HDR; additive or alpha"
+ },
+ "muzzle_flash": {
+  "cols": 4,
+  "rows": 2,
+  "frames": 8,
+  "fps": 0,
+  "note": "row 0: four seen from the front; row 1: four from the side, muzzle at x=.1 y=.5, shoots to +x. emissive"
+ },
+ "spark": {
+  "cols": 4,
+  "rows": 1,
+  "frames": 4,
+  "fps": 0,
+  "note": "streaks, head at +x. emissive"
+ },
+ "debris": {
+  "cols": 4,
+  "rows": 4,
+  "frames": 16,
+  "fps": 0,
+  "normal": "debris_n",
+  "note": "rows: concrete, plaster/brick, wood splinters, metal shards. lit already; debris_n for relighting"
+ },
+ "sand_wisp": {
+  "cols": 4,
+  "rows": 4,
+  "frames": 16,
+  "fps": 8,
+  "loop": true,
+  "note": "cells 512x256, drifts to +x"
+ },
+ "heat_noise": {
+  "cols": 1,
+  "rows": 1,
+  "frames": 1,
+  "fps": 0,
+  "note": "tiling 256: RG offset (0.5 = none), B fine"
+ }
+}

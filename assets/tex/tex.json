@@ -1,0 +1,494 @@
+{
+ "sand": {
+  "size": 4.0,
+  "avg": [
+   0.4212,
+   0.3261,
+   0.2158
+  ],
+  "rough": 0.93,
+  "metal": 0.0,
+  "px": 2048,
+  "src": "polyhaven:sand_03"
+ },
+ "sand_packed": {
+  "size": 4.0,
+  "avg": [
+   0.3599,
+   0.27,
+   0.175
+  ],
+  "rough": 0.926,
+  "metal": 0.0,
+  "px": 2048,
+  "src": "polyhaven:dry_ground_rocks"
+ },
+ "mud_cracked": {
+  "size": 2.2,
+  "avg": [
+   0.37,
+   0.29,
+   0.2
+  ],
+  "rough": 0.892,
+  "metal": 0.0,
+  "px": 1024,
+  "src": "polyhaven:dry_ground_01"
+ },
+ "dirt_floor": {
+  "size": 4.14,
+  "avg": [
+   0.3408,
+   0.2549,
+   0.165
+  ],
+  "rough": 0.879,
+  "metal": 0.0,
+  "px": 2048,
+  "src": "polyhaven:dirt_floor"
+ },
+ "dirt_rubble": {
+  "size": 2.0,
+  "avg": [
+   0.3107,
+   0.2548,
+   0.1899
+  ],
+  "rough": 0.887,
+  "metal": 0.0,
+  "px": 2048,
+  "src": "polyhaven:concrete_debris"
+ },
+ "gravel": {
+  "size": 2.0,
+  "avg": [
+   0.2899,
+   0.2401,
+   0.18
+  ],
+  "rough": 0.872,
+  "metal": 0.0,
+  "px": 1024,
+  "src": "polyhaven:rocky_trail"
+ },
+ "asphalt_cracked": {
+  "size": 6.0,
+  "avg": [
+   0.0815,
+   0.0763,
+   0.0682
+  ],
+  "rough": 0.885,
+  "metal": 0.0,
+  "px": 2048,
+  "src": "polyhaven:asphalt_02"
+ },
+ "paving": {
+  "size": 1.8,
+  "avg": [
+   0.33,
+   0.285,
+   0.2252
+  ],
+  "rough": 0.83,
+  "metal": 0.0,
+  "px": 1024,
+  "src": "polyhaven:concrete_pavement"
+ },
+ "plaster_worn": {
+  "size": 3.0,
+  "avg": [
+   0.5574,
+   0.4649,
+   0.3472
+  ],
+  "rough": 0.862,
+  "metal": 0.0,
+  "px": 2048,
+  "src": "polyhaven:concrete_wall_003"
+ },
+ "plaster_plain": {
+  "size": 3.2,
+  "avg": [
+   0.4998,
+   0.4095,
+   0.2943
+  ],
+  "rough": 0.9,
+  "metal": 0.0,
+  "px": 2048,
+  "src": "polyhaven:grey_plaster_03"
+ },
+ "plaster_painted": {
+  "size": 1.8,
+  "avg": [
+   0.3314,
+   0.4051,
+   0.3778
+  ],
+  "rough": 0.801,
+  "metal": 0.0,
+  "px": 1024,
+  "src": "polyhaven:peeling_painted_wall"
+ },
+ "plaster_damaged": {
+  "size": 1.85,
+  "avg": [
+   0.4501,
+   0.3598,
+   0.2652
+  ],
+  "rough": 0.86,
+  "metal": 0.0,
+  "px": 2048,
+  "src": "polyhaven:damaged_plaster"
+ },
+ "concrete_wall": {
+  "size": 2.16,
+  "avg": [
+   0.3613,
+   0.3269,
+   0.2704
+  ],
+  "rough": 0.816,
+  "metal": 0.0,
+  "px": 2048,
+  "src": "polyhaven:concrete_wall_007"
+ },
+ "concrete_floor": {
+  "size": 3.0,
+  "avg": [
+   0.2501,
+   0.2322,
+   0.2
+  ],
+  "rough": 0.776,
+  "metal": 0.0,
+  "px": 1024,
+  "src": "polyhaven:concrete_floor_worn_001"
+ },
+ "concrete_rough": {
+  "size": 1.23,
+  "avg": [
+   0.36,
+   0.325,
+   0.27
+  ],
+  "rough": 0.911,
+  "metal": 0.0,
+  "px": 1024,
+  "src": "polyhaven:rough_concrete"
+ },
+ "mudbrick": {
+  "size": 2.4,
+  "avg": [
+   0.4138,
+   0.3084,
+   0.2008
+  ],
+  "rough": 0.913,
+  "metal": 0,
+  "px": 1024,
+  "src": "made here"
+ },
+ "brick": {
+  "size": 2.0,
+  "avg": [
+   0.34,
+   0.245,
+   0.16
+  ],
+  "rough": 0.948,
+  "metal": 0.0,
+  "px": 1024,
+  "src": "polyhaven:yellow_brick"
+ },
+ "stone_blocks": {
+  "size": 2.0,
+  "avg": [
+   0.44,
+   0.35,
+   0.235
+  ],
+  "rough": 0.836,
+  "metal": 0.0,
+  "px": 2048,
+  "src": "polyhaven:white_sandstone_bricks_03"
+ },
+ "tiles_floor": {
+  "size": 1.5,
+  "avg": [
+   0.32,
+   0.28,
+   0.235
+  ],
+  "rough": 0.468,
+  "metal": 0.0,
+  "px": 1024,
+  "src": "polyhaven:floor_tiles_06"
+ },
+ "wood_planks": {
+  "size": 2.0,
+  "avg": [
+   0.235,
+   0.18,
+   0.125
+  ],
+  "rough": 0.787,
+  "metal": 0.0,
+  "px": 1024,
+  "src": "polyhaven:weathered_planks"
+ },
+ "wood_door": {
+  "size": 1.6,
+  "avg": [
+   0.1242,
+   0.1993,
+   0.1952
+  ],
+  "rough": 0.726,
+  "metal": 0.0,
+  "px": 1024,
+  "src": "polyhaven:distressed_painted_planks"
+ },
+ "metal_painted": {
+  "size": 1.0,
+  "avg": [
+   0.3989,
+   0.3985,
+   0.3584
+  ],
+  "rough": 0.584,
+  "metal": 0.0,
+  "px": 1024,
+  "src": "polyhaven:green_metal_rust"
+ },
+ "metal_rust": {
+  "size": 2.0,
+  "avg": [
+   0.19,
+   0.105,
+   0.065
+  ],
+  "rough": 0.851,
+  "metal": 0.127,
+  "px": 1024,
+  "src": "polyhaven:rusty_metal_04"
+ },
+ "corrugated": {
+  "size": 1.8,
+  "avg": [
+   0.33,
+   0.3,
+   0.265
+  ],
+  "rough": 0.666,
+  "metal": 0.003,
+  "px": 1024,
+  "src": "polyhaven:worn_corrugated_iron"
+ },
+ "shutter": {
+  "size": 1.9,
+  "avg": [
+   0.3301,
+   0.31,
+   0.2649
+  ],
+  "rough": 0.623,
+  "metal": 0.001,
+  "px": 1024,
+  "src": "polyhaven:rusty_metal_shutter"
+ },
+ "fabric": {
+  "size": 0.81,
+  "avg": [
+   0.5601,
+   0.5093,
+   0.4303
+  ],
+  "rough": 0.923,
+  "metal": 0.0,
+  "px": 1024,
+  "src": "polyhaven:rough_linen"
+ },
+ "sandbag": {
+  "size": 0.55,
+  "avg": [
+   0.3699,
+   0.2847,
+   0.185
+  ],
+  "rough": 0.945,
+  "metal": 0.0,
+  "px": 1024,
+  "src": "polyhaven:hessian_380"
+ },
+ "rock_cliff": {
+  "size": 3.6,
+  "avg": [
+   0.34,
+   0.245,
+   0.16
+  ],
+  "rough": 0.913,
+  "metal": 0.0,
+  "px": 2048,
+  "src": "polyhaven:cliff_side"
+ },
+ "rock_face": {
+  "size": 2.7,
+  "avg": [
+   0.33,
+   0.25,
+   0.168
+  ],
+  "rough": 0.907,
+  "metal": 0.0,
+  "px": 1024,
+  "src": "polyhaven:rock_face_03"
+ },
+ "rubber": {
+  "size": 0.5,
+  "avg": [
+   0.0283,
+   0.0267,
+   0.0245
+  ],
+  "rough": 0.801,
+  "metal": 0,
+  "px": 1024,
+  "src": "made here"
+ },
+ "plaster_smooth": {
+  "size": 4.0,
+  "avg": [
+   0.599,
+   0.5456,
+   0.4768
+  ],
+  "rough": 0.88,
+  "metal": 0.0,
+  "px": 2048,
+  "src": "polyhaven:painted_plaster_wall"
+ },
+ "tiles_terrazzo": {
+  "size": 2.0,
+  "avg": [
+   0.4574,
+   0.4075,
+   0.3376
+  ],
+  "rough": 0.395,
+  "metal": 0,
+  "px": 1024,
+  "src": "made here"
+ },
+ "tiles_clay": {
+  "size": 1.9,
+  "avg": [
+   0.42,
+   0.3099,
+   0.225
+  ],
+  "rough": 0.468,
+  "metal": 0.0,
+  "px": 1024,
+  "src": "polyhaven:interior_tiles"
+ },
+ "linoleum": {
+  "size": 2.0,
+  "avg": [
+   0.3756,
+   0.3068,
+   0.2109
+  ],
+  "rough": 0.512,
+  "metal": 0,
+  "px": 1024,
+  "src": "made here"
+ },
+ "tiles_wall": {
+  "size": 1.8,
+  "avg": [
+   0.577,
+   0.5602,
+   0.5149
+  ],
+  "rough": 0.308,
+  "metal": 0,
+  "px": 1024,
+  "src": "made here"
+ },
+ "tiles_pattern": {
+  "size": 1.6,
+  "avg": [
+   0.3597,
+   0.3246,
+   0.2686
+  ],
+  "rough": 0.525,
+  "metal": 0,
+  "px": 1024,
+  "src": "made here"
+ },
+ "stone_clad": {
+  "size": 2.5,
+  "avg": [
+   0.503,
+   0.4347,
+   0.3267
+  ],
+  "rough": 0.86,
+  "metal": 0,
+  "px": 1024,
+  "src": "made here"
+ },
+ "rugs_a": {
+  "size": 1.0,
+  "avg": [
+   0.3012,
+   0.2016,
+   0.1449
+  ],
+  "rough": 0.96,
+  "metal": 0,
+  "px": 1024,
+  "src": "made here"
+ },
+ "rugs_b": {
+  "size": 1.0,
+  "avg": [
+   0.3062,
+   0.2099,
+   0.1363
+  ],
+  "rough": 0.96,
+  "metal": 0,
+  "px": 1024,
+  "src": "made here"
+ },
+ "pictures": {
+  "size": 1.0,
+  "avg": [
+   0.3314,
+   0.296,
+   0.233
+  ],
+  "rough": 0.62,
+  "metal": 0,
+  "px": 1024,
+  "src": "made here"
+ },
+ "goods": {
+  "size": 1.0,
+  "avg": [
+   0.2802,
+   0.2279,
+   0.1815
+  ],
+  "rough": 0.6,
+  "metal": 0,
+  "px": 1024,
+  "src": "made here"
+ }
+}

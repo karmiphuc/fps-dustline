@@ -1,0 +1,35 @@
+# Dustline
+
+Third-person 20 v 20 battle in a desert town, with tanks, in the browser. You and 19 comrades against 20; everybody but you is a bot.
+
+**Play: https://karmiphuc.github.io/fps-dustline/**
+
+Needs desktop Chrome with WebGPU and a good graphics chip (made on a Mac mini M4), a mouse and a keyboard. The first visit downloads a lot, later visits are faster. If it runs slowly, choose a lower quality in the settings.
+
+Work in progress. This repository holds only the playable game, not its source code.
+
+## Keys
+
+| Key | Does |
+|---|---|
+| W A S D, Shift | move, sprint |
+| Mouse: left, right, middle | fire, aim, mark an enemy or place |
+| Space | climb over, jump, stand up |
+| C, Z | crouch, lie down |
+| Q, E, V | lean left, lean right, swap shoulder |
+| R, B, 1, 2 | reload, fire mode, main weapon, second weapon |
+| G, H | grenade, smoke (let go to throw) |
+| F | hold: help the wounded, repair. Tap: tank in, out |
+| X, N | send the squad where you look, call it back |
+| M, Tab, Esc | map, scoreboard, pause and settings |
+
+In a tank: 1 is the driver with the cannon, 2 the roof gun.
+
+## Credits and licences
+
+- Walking and jogging, partly: "The 100STYLE Dataset - Ian Mason", CC BY 4.0, changed by us.
+- Running and crouching: the data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
+- three.js, MIT licence, (c) three.js authors.
+- All other sources: `ASSETS.md`.
+
+The game itself: (c) 2026 K, all rights reserved.

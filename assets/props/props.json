@@ -1,0 +1,2133 @@
+{
+"aircon": {
+"size": [
+0.8,
+0.643,
+0.375
+],
+"min": [
+-0.4,
+-0.0,
+-0.187
+],
+"tris": 3581,
+"tris1": 597,
+"material": "metal",
+"alpha": false,
+"src": "polyhaven:exterior_aircon_unit",
+"kind": "metal",
+"kB": 532
+},
+"ammo_crate": {
+"size": [
+0.816,
+0.3,
+0.538
+],
+"min": [
+-0.408,
+0.0,
+-0.269
+],
+"tris": 4179,
+"tris1": 597,
+"material": "wood",
+"alpha": false,
+"src": "polyhaven:old_military_crate",
+"kind": "wood",
+"kB": 587
+},
+"armchair": {
+"size": [
+0.672,
+1.058,
+0.664
+],
+"min": [
+-0.336,
+0,
+-0.332
+],
+"tris": 2587,
+"tris1": 497,
+"material": "cloth",
+"alpha": false,
+"src": "polyhaven:GreenChair_01",
+"kind": "cloth",
+"kB": 425
+},
+"barrel_1": {
+"size": [
+0.564,
+0.88,
+0.564
+],
+"min": [
+-0.282,
+0,
+-0.282
+],
+"tris": 1492,
+"tris1": 298,
+"material": "metal",
+"alpha": false,
+"src": "polyhaven:Barrel_01",
+"kind": "metal",
+"kB": 462
+},
+"barrel_2": {
+"size": [
+0.634,
+0.93,
+0.639
+],
+"min": [
+-0.317,
+-0.0,
+-0.319
+],
+"tris": 1473,
+"tris1": 297,
+"material": "metal",
+"alpha": false,
+"src": "polyhaven:barrel_03",
+"kind": "metal",
+"kB": 390
+},
+"barrel_plastic": {
+"size": [
+0.488,
+0.88,
+0.485
+],
+"min": [
+-0.244,
+0,
+-0.242
+],
+"tris": 1491,
+"tris1": 298,
+"material": "wood",
+"alpha": false,
+"src": "polyhaven:Barrel_02",
+"kind": "plastic",
+"kB": 247
+},
+"basket": {
+"size": [
+0.383,
+0.119,
+0.293
+],
+"min": [
+-0.191,
+-0.0,
+-0.146
+],
+"tris": 2387,
+"tris1": 398,
+"material": "wood",
+"alpha": false,
+"src": "polyhaven:wicker_basket_01",
+"kind": "wood",
+"kB": 604
+},
+"bed_frame": {
+"size": [
+0.905,
+1.205,
+2.002
+],
+"min": [
+-0.452,
+-0.003,
+-1.001
+],
+"tris": 5970,
+"tris1": 995,
+"material": "metal",
+"alpha": false,
+"src": "polyhaven:old_bed_frame",
+"kind": "metal",
+"kB": 869
+},
+"block_wall": {
+"size": [
+1.989,
+1.225,
+0.633
+],
+"min": [
+-0.995,
+0,
+-0.317
+],
+"tris": 692,
+"tris1": 692,
+"material": "concrete",
+"alpha": false,
+"src": "made here",
+"kind": "concrete",
+"kB": 468
+},
+"bookcase": {
+"size": [
+1.168,
+1.754,
+0.494
+],
+"min": [
+-0.584,
+-0.0,
+-0.247
+],
+"tris": 2587,
+"tris1": 497,
+"material": "wood",
+"alpha": false,
+"src": "polyhaven:wooden_bookshelf_worn",
+"kind": "wood",
+"kB": 781
+},
+"boulder_1": {
+"size": [
+2.405,
+1.476,
+3.073
+],
+"min": [
+-1.204,
+-0.074,
+-1.534
+],
+"tris": 4477,
+"tris1": 696,
+"material": "concrete",
+"alpha": false,
+"src": "polyhaven:namaqualand_boulder_03",
+"kind": "rock",
+"kB": 703
+},
+"boulder_2": {
+"size": [
+2.518,
+1.903,
+2.495
+],
+"min": [
+-1.257,
+-0.098,
+-1.247
+],
+"tris": 4477,
+"tris1": 696,
+"material": "concrete",
+"alpha": false,
+"src": "polyhaven:namaqualand_boulder_04",
+"kind": "rock",
+"kB": 739
+},
+"bush_1": {
+"size": [
+1.082,
+1.006,
+1.14
+],
+"min": [
+-0.531,
+-0.144,
+-0.486
+],
+"tris": 3907,
+"tris1": 895,
+"material": "wood",
+"alpha": true,
+"src": "polyhaven:wild_rooibos_bush",
+"kind": "plant",
+"kB": 533
+},
+"bush_2": {
+"size": [
+0.825,
+0.947,
+0.714
+],
+"min": [
+-0.412,
+-0.097,
+-0.367
+],
+"tris": 3165,
+"tris1": 765,
+"material": "wood",
+"alpha": true,
+"src": "polyhaven:wild_rooibos_bush",
+"kind": "plant",
+"kB": 484
+},
+"bush_3": {
+"size": [
+0.566,
+0.657,
+0.636
+],
+"min": [
+-0.289,
+-0.062,
+-0.319
+],
+"tris": 2551,
+"tris1": 527,
+"material": "wood",
+"alpha": true,
+"src": "polyhaven:wild_rooibos_bush",
+"kind": "plant",
+"kB": 443
+},
+"camo_net": {
+"size": [
+8.696,
+1.961,
+8.6
+],
+"min": [
+-4.343,
+1.108,
+-4.3
+],
+"tris": 1800,
+"tris1": 338,
+"material": "cloth",
+"alpha": true,
+"src": "made here",
+"kind": "cloth",
+"kB": 385
+},
+"car_covered": {
+"size": [
+1.793,
+1.413,
+4.372
+],
+"min": [
+-0.895,
+-0.002,
+-2.188
+],
+"tris": 5970,
+"tris1": 994,
+"material": "cloth",
+"alpha": false,
+"src": "polyhaven:covered_car",
+"kind": "cloth",
+"kB": 641
+},
+"car_wreck": {
+"size": [
+1.778,
+1.192,
+4.472
+],
+"min": [
+-0.889,
+0,
+-2.236
+],
+"tris": 14911,
+"tris1": 1885,
+"material": "metal",
+"alpha": false,
+"src": "made here",
+"kind": "metal",
+"kB": 2431
+},
+"cardboard_box": {
+"size": [
+0.387,
+0.341,
+0.515
+],
+"min": [
+-0.194,
+0.001,
+-0.257
+],
+"tris": 1193,
+"tris1": 198,
+"material": "cloth",
+"alpha": false,
+"src": "polyhaven:cardboard_box_01",
+"kind": "cloth",
+"kB": 343
+},
+"carpet_rolls": {
+"size": [
+2.059,
+0.378,
+0.551
+],
+"min": [
+-1.03,
+0,
+-0.275
+],
+"tris": 456,
+"tris1": 456,
+"material": "cloth",
+"alpha": false,
+"src": "made here",
+"kind": "cloth",
+"kB": 209
+},
+"cart": {
+"size": [
+1.39,
+1.194,
+2.9
+],
+"min": [
+-0.695,
+0,
+-1.45
+],
+"tris": 1408,
+"tris1": 995,
+"material": "wood",
+"alpha": false,
+"src": "made here",
+"kind": "wood",
+"kB": 653
+},
+"cash_register": {
+"size": [
+0.48,
+0.498,
+0.498
+],
+"min": [
+-0.24,
+-0.001,
+-0.249
+],
+"tris": 2587,
+"tris1": 447,
+"material": "metal",
+"alpha": false,
+"src": "polyhaven:CashRegister_01",
+"kind": "metal",
+"kB": 448
+},
+"ceiling_fan": {
+"size": [
+1.463,
+0.516,
+1.463
+],
+"min": [
+-0.731,
+-0.0,
+-0.731
+],
+"tris": 2189,
+"tris1": 496,
+"material": "metal",
+"alpha": false,
+"src": "polyhaven:ceiling_fan",
+"kind": "metal",
+"kB": 304
+},
+"cement_bag": {
+"size": [
+0.462,
+0.18,
+0.7
+],
+"min": [
+-0.231,
+0,
+-0.35
+],
+"tris": 844,
+"tris1": 199,
+"material": "sand",
+"alpha": false,
+"src": "polyhaven:cement_bag",
+"kind": "sand",
+"kB": 157
+},
+"chair": {
+"size": [
+0.512,
+1.011,
+0.53
+],
+"min": [
+-0.256,
+0,
+-0.265
+],
+"tris": 1246,
+"tris1": 398,
+"material": "wood",
+"alpha": false,
+"src": "polyhaven:painted_wooden_chair_02",
+"kind": "wood",
+"kB": 592
+},
+"chair_plastic": {
+"size": [
+0.642,
+0.88,
+0.628
+],
+"min": [
+-0.321,
+0,
+-0.314
+],
+"tris": 2189,
+"tris1": 416,
+"material": "wood",
+"alpha": false,
+"src": "polyhaven:plastic_monobloc_chair_01",
+"kind": "plastic",
+"kB": 409
+},
+"cliff_1": {
+"size": [
+8.272,
+4.965,
+4.39
+],
+"min": [
+-4.139,
+0.0,
+-2.195
+],
+"tris": 5970,
+"tris1": 994,
+"material": "concrete",
+"alpha": false,
+"src": "polyhaven:namaqualand_cliff_01",
+"kind": "rock",
+"kB": 793
+},
+"cliff_2": {
+"size": [
+20.179,
+7.194,
+6.612
+],
+"min": [
+-10.115,
+-0.017,
+-3.303
+],
+"tris": 5970,
+"tris1": 995,
+"material": "concrete",
+"alpha": false,
+"src": "polyhaven:namaqualand_cliff_02",
+"kind": "rock",
+"kB": 948
+},
+"concrete_block": {
+"size": [
+1.564,
+1.11,
+0.44
+],
+"min": [
+-0.782,
+0.0,
+-0.221
+],
+"tris": 2587,
+"tris1": 417,
+"material": "concrete",
+"alpha": false,
+"src": "polyhaven:concrete_road_barrier_02",
+"kind": "concrete",
+"kB": 661
+},
+"container_1": {
+"size": [
+6.136,
+2.594,
+2.448
+],
+"min": [
+-3.068,
+0,
+-1.224
+],
+"tris": 1876,
+"tris1": 894,
+"material": "metal",
+"alpha": false,
+"src": "made here",
+"kind": "metal",
+"kB": 1300
+},
+"container_2": {
+"size": [
+6.136,
+2.594,
+2.448
+],
+"min": [
+-3.068,
+0,
+-1.224
+],
+"tris": 1876,
+"tris1": 894,
+"material": "metal",
+"alpha": false,
+"src": "made here",
+"kind": "metal",
+"kB": 1276
+},
+"crate_1": {
+"size": [
+0.825,
+0.349,
+0.409
+],
+"min": [
+-0.412,
+0.001,
+-0.204
+],
+"tris": 2985,
+"tris1": 497,
+"material": "wood",
+"alpha": false,
+"src": "polyhaven:wooden_crate_01",
+"kind": "wood",
+"kB": 524
+},
+"crate_2": {
+"size": [
+1.241,
+0.465,
+0.52
+],
+"min": [
+-0.621,
+0.0,
+-0.26
+],
+"tris": 4975,
+"tris1": 696,
+"material": "wood",
+"alpha": false,
+"src": "polyhaven:wooden_military_crate",
+"kind": "wood",
+"kB": 774
+},
+"crate_big": {
+"size": [
+1.02,
+0.972,
+1.069
+],
+"min": [
+-0.51,
+0,
+-0.535
+],
+"tris": 600,
+"tris1": 600,
+"material": "wood",
+"alpha": false,
+"src": "made here",
+"kind": "wood",
+"kB": 361
+},
+"cupboard": {
+"size": [
+1.195,
+1.182,
+0.617
+],
+"min": [
+-0.597,
+0,
+-0.308
+],
+"tris": 2227,
+"tris1": 497,
+"material": "wood",
+"alpha": false,
+"src": "polyhaven:painted_wooden_cabinet",
+"kind": "wood",
+"kB": 391
+},
+"dead_tree": {
+"size": [
+2.443,
+4.321,
+2.666
+],
+"min": [
+-1.955,
+-0.065,
+-1.374
+],
+"tris": 4714,
+"tris1": 994,
+"material": "wood",
+"alpha": false,
+"src": "made here (+polyhaven bark)",
+"kind": "wood",
+"kB": 1149
+},
+"dresser": {
+"size": [
+0.798,
+2.055,
+0.578
+],
+"min": [
+-0.399,
+0,
+-0.289
+],
+"tris": 966,
+"tris1": 398,
+"material": "wood",
+"alpha": false,
+"src": "polyhaven:painted_wooden_cabinet_02",
+"kind": "wood",
+"kB": 259
+},
+"fence_corrugated": {
+"size": [
+2.214,
+2.105,
+0.119
+],
+"min": [
+-1.107,
+0,
+-0.059
+],
+"tris": 1020,
+"tris1": 895,
+"material": "metal",
+"alpha": false,
+"src": "made here",
+"kind": "metal",
+"kB": 472
+},
+"flower_pot": {
+"size": [
+0.427,
+0.355,
+0.423
+],
+"min": [
+-0.213,
+-0.0,
+-0.212
+],
+"tris": 894,
+"tris1": 199,
+"material": "concrete",
+"alpha": false,
+"src": "polyhaven:planter_pot_clay",
+"kind": "concrete",
+"kB": 289
+},
+"food": {
+"size": [
+0.524,
+0.238,
+0.115
+],
+"min": [
+-0.262,
+0,
+-0.058
+],
+"tris": 1292,
+"tris1": 298,
+"material": "metal",
+"alpha": false,
+"src": "polyhaven:long_life_food",
+"kind": "metal",
+"kB": 437
+},
+"fridge": {
+"size": [
+0.6,
+1.555,
+0.672
+],
+"min": [
+-0.3,
+0,
+-0.336
+],
+"tris": 240,
+"tris1": 240,
+"material": "metal",
+"alpha": false,
+"src": "made here",
+"kind": "metal",
+"kB": 341
+},
+"fuel_pump": {
+"size": [
+1.089,
+1.95,
+0.65
+],
+"min": [
+-0.544,
+0,
+-0.325
+],
+"tris": 626,
+"tris1": 626,
+"material": "metal",
+"alpha": false,
+"src": "made here",
+"kind": "metal",
+"kB": 424
+},
+"fuel_tank": {
+"size": [
+5.24,
+3.461,
+2.612
+],
+"min": [
+-2.62,
+-0.001,
+-1.112
+],
+"tris": 1984,
+"tris1": 894,
+"material": "metal",
+"alpha": false,
+"src": "made here",
+"kind": "metal",
+"kB": 1215
+},
+"gas_bottle": {
+"size": [
+0.41,
+0.642,
+0.41
+],
+"min": [
+-0.205,
+-0.0,
+-0.205
+],
+"tris": 2587,
+"tris1": 447,
+"material": "metal",
+"alpha": false,
+"src": "polyhaven:small_lpg_tank",
+"kind": "metal",
+"kB": 634
+},
+"gate_iron": {
+"size": [
+2.95,
+2.93,
+0.097
+],
+"min": [
+-1.475,
+0,
+-0.049
+],
+"tris": 5969,
+"tris1": 995,
+"material": "metal",
+"alpha": false,
+"src": "polyhaven:large_iron_gate",
+"kind": "metal",
+"kB": 775
+},
+"gate_metal": {
+"size": [
+3.45,
+2.475,
+0.154
+],
+"min": [
+-1.725,
+0,
+-0.077
+],
+"tris": 920,
+"tris1": 895,
+"material": "metal",
+"alpha": false,
+"src": "made here",
+"kind": "metal",
+"kB": 426
+},
+"generator": {
+"size": [
+0.819,
+0.577,
+0.566
+],
+"min": [
+-0.41,
+0.0,
+-0.282
+],
+"tris": 5970,
+"tris1": 994,
+"material": "metal",
+"alpha": false,
+"src": "polyhaven:portable_generator",
+"kind": "metal",
+"kB": 870
+},
+"hedgehog": {
+"size": [
+1.333,
+1.104,
+1.335
+],
+"min": [
+-0.667,
+0,
+-0.667
+],
+"tris": 144,
+"tris1": 144,
+"material": "metal",
+"alpha": false,
+"src": "made here",
+"kind": "metal",
+"kB": 361
+},
+"hesco": {
+"size": [
+1.308,
+1.504,
+1.294
+],
+"min": [
+-0.654,
+0,
+-0.647
+],
+"tris": 2192,
+"tris1": 894,
+"material": "sand",
+"alpha": false,
+"src": "made here",
+"kind": "sand",
+"kB": 390
+},
+"jerrycan_metal": {
+"size": [
+0.36,
+0.5,
+0.172
+],
+"min": [
+-0.18,
+0,
+-0.086
+],
+"tris": 2587,
+"tris1": 398,
+"material": "metal",
+"alpha": false,
+"src": "polyhaven:metal_jerrycan_green",
+"kind": "metal",
+"kB": 640
+},
+"jerrycan_plastic": {
+"size": [
+0.307,
+0.437,
+0.192
+],
+"min": [
+-0.154,
+0,
+-0.096
+],
+"tris": 324,
+"tris1": 324,
+"material": "wood",
+"alpha": false,
+"src": "made here",
+"kind": "plastic",
+"kB": 60
+},
+"jersey_barrier": {
+"size": [
+2.4,
+0.939,
+0.62
+],
+"min": [
+-1.2,
+0,
+-0.31
+],
+"tris": 340,
+"tris1": 340,
+"material": "concrete",
+"alpha": false,
+"src": "made here",
+"kind": "concrete",
+"kB": 290
+},
+"kettle": {
+"size": [
+0.257,
+0.244,
+0.198
+],
+"min": [
+-0.129,
+-0.0,
+-0.099
+],
+"tris": 1492,
+"tris1": 298,
+"material": "metal",
+"alpha": false,
+"src": "polyhaven:vintage_electric_kettle",
+"kind": "metal",
+"kB": 498
+},
+"ladder": {
+"size": [
+0.959,
+1.335,
+0.5
+],
+"min": [
+-0.48,
+0,
+-0.25
+],
+"tris": 2388,
+"tris1": 497,
+"material": "wood",
+"alpha": false,
+"src": "polyhaven:wooden_ladder",
+"kind": "wood",
+"kB": 675
+},
+"mattress": {
+"size": [
+1.931,
+0.283,
+0.86
+],
+"min": [
+-0.966,
+0,
+-0.43
+],
+"tris": 512,
+"tris1": 512,
+"material": "cloth",
+"alpha": false,
+"src": "made here",
+"kind": "cloth",
+"kB": 125
+},
+"nightstand": {
+"size": [
+0.505,
+0.616,
+0.509
+],
+"min": [
+-0.252,
+0,
+-0.254
+],
+"tris": 470,
+"tris1": 199,
+"material": "wood",
+"alpha": false,
+"src": "polyhaven:painted_wooden_nightstand",
+"kind": "wood",
+"kB": 413
+},
+"office_desk": {
+"size": [
+1.84,
+0.725,
+0.871
+],
+"min": [
+-0.92,
+-0.0,
+-0.436
+],
+"tris": 3383,
+"tris1": 597,
+"material": "metal",
+"alpha": false,
+"src": "polyhaven:metal_office_desk",
+"kind": "metal",
+"kB": 361
+},
+"pallet": {
+"size": [
+1.201,
+0.144,
+0.805
+],
+"min": [
+-0.6,
+0,
+-0.402
+],
+"tris": 264,
+"tris1": 264,
+"material": "wood",
+"alpha": false,
+"src": "made here",
+"kind": "wood",
+"kB": 242
+},
+"palm_1": {
+"size": [
+6.466,
+9.707,
+6.186
+],
+"min": [
+-2.074,
+0,
+-3.123
+],
+"tris": 3094,
+"tris1": 658,
+"material": "wood",
+"alpha": true,
+"src": "made here (+polyhaven bark)",
+"kind": "plant",
+"kB": 811
+},
+"palm_2": {
+"size": [
+5.721,
+6.993,
+5.731
+],
+"min": [
+-4.124,
+0,
+-2.835
+],
+"tris": 2506,
+"tris1": 622,
+"material": "wood",
+"alpha": true,
+"src": "made here (+polyhaven bark)",
+"kind": "plant",
+"kB": 936
+},
+"pickup_wreck": {
+"size": [
+1.884,
+1.606,
+5.518
+],
+"min": [
+-0.942,
+0,
+-2.759
+],
+"tris": 14916,
+"tris1": 1887,
+"material": "metal",
+"alpha": false,
+"src": "made here",
+"kind": "metal",
+"kB": 2460
+},
+"pillows": {
+"size": [
+0.94,
+0.451,
+0.451
+],
+"min": [
+-0.47,
+-0.002,
+-0.226
+],
+"tris": 1393,
+"tris1": 298,
+"material": "cloth",
+"alpha": false,
+"src": "polyhaven:throw_pillows_01",
+"kind": "cloth",
+"kB": 1028
+},
+"plastic_crate": {
+"size": [
+0.506,
+0.254,
+0.406
+],
+"min": [
+-0.253,
+0,
+-0.203
+],
+"tris": 3184,
+"tris1": 597,
+"material": "wood",
+"alpha": true,
+"src": "polyhaven:plastic_crate_02",
+"kind": "plastic",
+"kB": 403
+},
+"pot_brass": {
+"size": [
+0.301,
+0.291,
+0.3
+],
+"min": [
+-0.151,
+0,
+-0.15
+],
+"tris": 1093,
+"tris1": 248,
+"material": "metal",
+"alpha": false,
+"src": "polyhaven:brass_pot_01",
+"kind": "metal",
+"kB": 232
+},
+"pot_enamel": {
+"size": [
+0.263,
+0.178,
+0.182
+],
+"min": [
+-0.132,
+-0.0,
+-0.091
+],
+"tris": 1293,
+"tris1": 248,
+"material": "metal",
+"alpha": false,
+"src": "polyhaven:pot_enamel_01",
+"kind": "metal",
+"kB": 225
+},
+"pots": {
+"size": [
+1.25,
+0.775,
+0.873
+],
+"min": [
+-0.625,
+0,
+-0.437
+],
+"tris": 1572,
+"tris1": 894,
+"material": "concrete",
+"alpha": false,
+"src": "made here",
+"kind": "concrete",
+"kB": 440
+},
+"power_pole": {
+"size": [
+2.2,
+8.42,
+0.854
+],
+"min": [
+-1.1,
+0,
+-0.574
+],
+"tris": 916,
+"tris1": 894,
+"material": "wood",
+"alpha": false,
+"src": "made here",
+"wires": {
+"wire0": [
+-1.0,
+8.09,
+0.12
+],
+"wire1": [
+-0.45,
+8.09,
+0.12
+],
+"wire2": [
+0.45,
+8.09,
+0.12
+],
+"wire3": [
+1.0,
+8.09,
+0.12
+]
+},
+"kind": "wood",
+"kB": 252
+},
+"radio": {
+"size": [
+0.579,
+0.376,
+0.149
+],
+"min": [
+-0.29,
+-0.0,
+-0.075
+],
+"tris": 2189,
+"tris1": 398,
+"material": "wood",
+"alpha": false,
+"src": "polyhaven:boombox",
+"kind": "plastic",
+"kB": 325
+},
+"radio_mast": {
+"size": [
+12.624,
+21.25,
+11.0
+],
+"min": [
+-6.312,
+-0.05,
+-7.25
+],
+"tris": 1786,
+"tris1": 994,
+"material": "metal",
+"alpha": false,
+"src": "made here",
+"kind": "metal",
+"kB": 366
+},
+"razor_wire": {
+"size": [
+2.51,
+1.062,
+0.93
+],
+"min": [
+-1.255,
+0,
+-0.465
+],
+"tris": 1028,
+"tris1": 895,
+"material": "metal",
+"alpha": false,
+"src": "made here",
+"kind": "metal",
+"kB": 271
+},
+"rock_1": {
+"size": [
+0.339,
+0.21,
+0.583
+],
+"min": [
+-0.169,
+-0.0,
+-0.292
+],
+"tris": 1094,
+"tris1": 178,
+"material": "concrete",
+"alpha": false,
+"src": "polyhaven:namaqualand_boulders_01",
+"kind": "rock",
+"kB": 748
+},
+"rock_2": {
+"size": [
+0.671,
+0.649,
+1.207
+],
+"min": [
+-0.335,
+0.001,
+-0.604
+],
+"tris": 2189,
+"tris1": 318,
+"material": "concrete",
+"alpha": false,
+"src": "polyhaven:namaqualand_boulder_06",
+"kind": "rock",
+"kB": 864
+},
+"rock_3": {
+"size": [
+2.518,
+0.878,
+1.233
+],
+"min": [
+-1.255,
+0.002,
+-0.616
+],
+"tris": 3980,
+"tris1": 597,
+"material": "concrete",
+"alpha": false,
+"src": "polyhaven:namaqualand_boulder_02",
+"kind": "rock",
+"kB": 946
+},
+"rock_4": {
+"size": [
+1.281,
+0.996,
+1.831
+],
+"min": [
+-0.642,
+-0.056,
+-0.917
+],
+"tris": 2984,
+"tris1": 446,
+"material": "concrete",
+"alpha": false,
+"src": "polyhaven:boulder_01",
+"kind": "rock",
+"kB": 893
+},
+"rock_5": {
+"size": [
+0.363,
+0.251,
+0.552
+],
+"min": [
+-0.182,
+0.001,
+-0.276
+],
+"tris": 895,
+"tris1": 158,
+"material": "concrete",
+"alpha": false,
+"src": "polyhaven:namaqualand_boulders_01",
+"kind": "rock",
+"kB": 751
+},
+"rock_6": {
+"size": [
+1.358,
+0.532,
+0.741
+],
+"min": [
+-0.683,
+0.005,
+-0.369
+],
+"tris": 2188,
+"tris1": 318,
+"material": "concrete",
+"alpha": false,
+"src": "polyhaven:namaqualand_boulder_05",
+"kind": "rock",
+"kB": 693
+},
+"rubble_1": {
+"size": [
+2.837,
+1.159,
+2.318
+],
+"min": [
+-1.418,
+0,
+-1.159
+],
+"tris": 5440,
+"tris1": 992,
+"material": "concrete",
+"alpha": false,
+"src": "made here",
+"kind": "concrete",
+"kB": 2238
+},
+"rubble_2": {
+"size": [
+3.729,
+1.553,
+3.023
+],
+"min": [
+-1.865,
+0,
+-1.512
+],
+"tris": 5920,
+"tris1": 976,
+"material": "concrete",
+"alpha": false,
+"src": "made here",
+"kind": "concrete",
+"kB": 2352
+},
+"rubble_3": {
+"size": [
+1.93,
+0.732,
+1.509
+],
+"min": [
+-0.965,
+0,
+-0.755
+],
+"tris": 3002,
+"tris1": 894,
+"material": "concrete",
+"alpha": false,
+"src": "made here",
+"kind": "concrete",
+"kB": 823
+},
+"sandbag_curve": {
+"size": [
+3.225,
+0.927,
+1.667
+],
+"min": [
+-1.613,
+0,
+-0.834
+],
+"tris": 5920,
+"tris1": 995,
+"material": "sand",
+"alpha": false,
+"src": "made here",
+"kind": "sand",
+"kB": 1820
+},
+"sandbag_wall": {
+"size": [
+2.126,
+1.076,
+0.675
+],
+"min": [
+-1.063,
+0,
+-0.337
+],
+"tris": 5520,
+"tris1": 894,
+"material": "sand",
+"alpha": false,
+"src": "made here",
+"kind": "sand",
+"kB": 1429
+},
+"satellite_dish": {
+"size": [
+0.92,
+1.049,
+0.69
+],
+"min": [
+-0.46,
+0,
+-0.345
+],
+"tris": 944,
+"tris1": 894,
+"material": "metal",
+"alpha": false,
+"src": "made here",
+"kind": "metal",
+"kB": 348
+},
+"school_chair": {
+"size": [
+0.498,
+0.886,
+0.595
+],
+"min": [
+-0.249,
+0,
+-0.297
+],
+"tris": 2189,
+"tris1": 416,
+"material": "wood",
+"alpha": false,
+"src": "polyhaven:SchoolChair_01",
+"kind": "plastic",
+"kB": 315
+},
+"school_desk": {
+"size": [
+0.627,
+0.776,
+0.481
+],
+"min": [
+-0.314,
+0.0,
+-0.24
+],
+"tris": 1990,
+"tris1": 417,
+"material": "wood",
+"alpha": false,
+"src": "polyhaven:SchoolDesk_01",
+"kind": "wood",
+"kB": 232
+},
+"shelf": {
+"size": [
+0.915,
+1.9,
+0.6
+],
+"min": [
+-0.458,
+-0.0,
+-0.3
+],
+"tris": 3184,
+"tris1": 597,
+"material": "metal",
+"alpha": false,
+"src": "polyhaven:worn_metal_rack",
+"kind": "metal",
+"kB": 482
+},
+"shrub_1": {
+"size": [
+0.816,
+1.048,
+1.02
+],
+"min": [
+-0.408,
+0,
+-0.51
+],
+"tris": 4975,
+"tris1": 894,
+"material": "wood",
+"alpha": true,
+"src": "polyhaven:shrub_02",
+"kind": "plant",
+"kB": 400
+},
+"shrub_2": {
+"size": [
+0.688,
+0.934,
+0.794
+],
+"min": [
+-0.344,
+0,
+-0.397
+],
+"tris": 4975,
+"tris1": 895,
+"material": "wood",
+"alpha": true,
+"src": "polyhaven:shrub_02",
+"kind": "plant",
+"kB": 384
+},
+"shrub_3": {
+"size": [
+1.102,
+0.816,
+1.424
+],
+"min": [
+-0.552,
+0.003,
+-0.71
+],
+"tris": 5571,
+"tris1": 894,
+"material": "wood",
+"alpha": true,
+"src": "polyhaven:shrub_02",
+"kind": "plant",
+"kB": 417
+},
+"sofa": {
+"size": [
+2.076,
+0.851,
+0.703
+],
+"min": [
+-1.038,
+-0.001,
+-0.352
+],
+"tris": 4179,
+"tris1": 696,
+"material": "cloth",
+"alpha": false,
+"src": "polyhaven:sofa_03",
+"kind": "cloth",
+"kB": 448
+},
+"stall_1": {
+"size": [
+2.72,
+2.467,
+1.91
+],
+"min": [
+-1.36,
+0,
+-0.955
+],
+"tris": 3956,
+"tris1": 993,
+"material": "cloth",
+"alpha": false,
+"src": "made here",
+"kind": "cloth",
+"kB": 1422
+},
+"stall_2": {
+"size": [
+2.72,
+2.467,
+1.91
+],
+"min": [
+-1.36,
+0,
+-0.955
+],
+"tris": 3956,
+"tris1": 993,
+"material": "cloth",
+"alpha": false,
+"src": "made here",
+"kind": "cloth",
+"kB": 1425
+},
+"stool": {
+"size": [
+0.425,
+0.438,
+0.442
+],
+"min": [
+-0.212,
+0.0,
+-0.221
+],
+"tris": 1194,
+"tris1": 297,
+"material": "wood",
+"alpha": false,
+"src": "polyhaven:wooden_stool_01",
+"kind": "wood",
+"kB": 630
+},
+"stove": {
+"size": [
+0.503,
+0.859,
+0.648
+],
+"min": [
+-0.251,
+0,
+-0.324
+],
+"tris": 4179,
+"tris1": 597,
+"material": "metal",
+"alpha": false,
+"src": "polyhaven:electric_stove",
+"kind": "metal",
+"kB": 458
+},
+"street_lamp": {
+"size": [
+0.42,
+6.786,
+1.973
+],
+"min": [
+-0.21,
+-0.01,
+-0.21
+],
+"tris": 208,
+"tris1": 208,
+"material": "metal",
+"alpha": false,
+"src": "made here",
+"kind": "metal",
+"kB": 87
+},
+"suitcase": {
+"size": [
+0.697,
+0.57,
+0.239
+],
+"min": [
+-0.347,
+-0.002,
+-0.119
+],
+"tris": 1592,
+"tris1": 298,
+"material": "cloth",
+"alpha": false,
+"src": "polyhaven:vintage_suitcase",
+"kind": "cloth",
+"kB": 396
+},
+"t_wall": {
+"size": [
+1.18,
+3.129,
+1.106
+],
+"min": [
+-0.59,
+0,
+-0.553
+],
+"tris": 324,
+"tris1": 324,
+"material": "concrete",
+"alpha": false,
+"src": "made here",
+"kind": "concrete",
+"kB": 213
+},
+"table": {
+"size": [
+1.283,
+0.746,
+0.616
+],
+"min": [
+-0.641,
+-0.0,
+-0.308
+],
+"tris": 1392,
+"tris1": 297,
+"material": "wood",
+"alpha": false,
+"src": "polyhaven:small_wooden_table_01",
+"kind": "wood",
+"kB": 219
+},
+"table_long": {
+"size": [
+1.924,
+0.767,
+0.91
+],
+"min": [
+-0.962,
+0,
+-0.455
+],
+"tris": 600,
+"tris1": 298,
+"material": "wood",
+"alpha": false,
+"src": "polyhaven:painted_wooden_table",
+"kind": "wood",
+"kB": 241
+},
+"tarp_stack": {
+"size": [
+1.882,
+1.219,
+1.542
+],
+"min": [
+-0.941,
+0,
+-0.771
+],
+"tris": 2552,
+"tris1": 895,
+"material": "cloth",
+"alpha": false,
+"src": "made here",
+"kind": "cloth",
+"kB": 332
+},
+"tent": {
+"size": [
+7.124,
+2.826,
+9.112
+],
+"min": [
+-3.562,
+-0.106,
+-4.556
+],
+"tris": 4984,
+"tris1": 1293,
+"material": "cloth",
+"alpha": false,
+"src": "made here",
+"kind": "cloth",
+"kB": 348
+},
+"trash_can": {
+"size": [
+0.546,
+0.634,
+0.389
+],
+"min": [
+-0.273,
+0,
+-0.194
+],
+"tris": 2387,
+"tris1": 397,
+"material": "metal",
+"alpha": false,
+"src": "polyhaven:metal_trash_can",
+"kind": "metal",
+"kB": 494
+},
+"truck": {
+"size": [
+2.69,
+2.903,
+6.848
+],
+"min": [
+-1.345,
+-0.02,
+-3.25
+],
+"tris": 10004,
+"tris1": 1796,
+"material": "metal",
+"alpha": false,
+"src": "made here",
+"kind": "metal",
+"kB": 2188
+},
+"tv": {
+"size": [
+0.4,
+0.411,
+0.35
+],
+"min": [
+-0.2,
+0.0,
+-0.175
+],
+"tris": 1790,
+"tris1": 348,
+"material": "wood",
+"alpha": false,
+"src": "polyhaven:television_02",
+"kind": "plastic",
+"kB": 249
+},
+"tyre": {
+"size": [
+0.6,
+0.166,
+0.604
+],
+"min": [
+-0.3,
+-0.0,
+-0.302
+],
+"tris": 1591,
+"tris1": 298,
+"material": "cloth",
+"alpha": false,
+"src": "polyhaven:old_tyre",
+"kind": "rubber",
+"kB": 553
+},
+"tyres_stack": {
+"size": [
+0.663,
+0.802,
+0.686
+],
+"min": [
+-0.327,
+-0.001,
+-0.34
+],
+"tris": 5365,
+"tris1": 895,
+"material": "cloth",
+"alpha": false,
+"src": "polyhaven:old_tyre",
+"kind": "rubber",
+"kB": 712
+},
+"utility_box": {
+"size": [
+0.52,
+1.12,
+0.432
+],
+"min": [
+-0.26,
+-0.0,
+-0.216
+],
+"tris": 2189,
+"tris1": 348,
+"material": "metal",
+"alpha": false,
+"src": "polyhaven:utility_box_01",
+"kind": "metal",
+"kB": 369
+},
+"van_wreck": {
+"size": [
+1.889,
+1.917,
+4.82
+],
+"min": [
+-0.944,
+0,
+-2.41
+],
+"tris": 14918,
+"tris1": 1888,
+"material": "metal",
+"alpha": false,
+"src": "made here",
+"kind": "metal",
+"kB": 2502
+},
+"wall_chunk_1": {
+"size": [
+2.748,
+1.889,
+1.304
+],
+"min": [
+-1.374,
+0,
+-0.652
+],
+"tris": 894,
+"tris1": 894,
+"material": "concrete",
+"alpha": false,
+"src": "made here",
+"kind": "concrete",
+"kB": 1525
+},
+"wall_chunk_2": {
+"size": [
+2.738,
+0.895,
+1.872
+],
+"min": [
+-1.369,
+0,
+-0.936
+],
+"tris": 876,
+"tris1": 876,
+"material": "concrete",
+"alpha": false,
+"src": "made here",
+"kind": "concrete",
+"kB": 612
+},
+"wall_clock": {
+"size": [
+0.321,
+0.322,
+0.035
+],
+"min": [
+-0.16,
+-0.001,
+-0.018
+],
+"tris": 894,
+"tris1": 248,
+"material": "wood",
+"alpha": false,
+"src": "polyhaven:wall_clock",
+"kind": "plastic",
+"kB": 183
+},
+"water_tank": {
+"size": [
+1.272,
+1.8,
+1.11
+],
+"min": [
+-0.636,
+0,
+-0.555
+],
+"tris": 1640,
+"tris1": 894,
+"material": "metal",
+"alpha": false,
+"src": "made here",
+"kind": "metal",
+"kB": 401
+}
+}
