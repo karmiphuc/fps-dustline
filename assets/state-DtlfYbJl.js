@@ -1,1 +1,0 @@
-import{Hn as e}from"./main-CN9UfIEi.js";var t=[],n=n=>t[n]??={ready:!1,muzzle:new e,gun:new e(0,0,1),coax:new e,mg:new e,exhaust:new e,ring:new e,turret:new e};export{t as n,n as t};

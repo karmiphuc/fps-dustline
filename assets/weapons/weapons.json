@@ -138,6 +138,51 @@
    "mag_LOD1": 50
   }
  },
+ "fittings": {
+  "length": 0.8553,
+  "sockets": {
+   "muzzle": [
+    0.0,
+    5.0,
+    0.0
+   ]
+  },
+  "pivots": {},
+  "tris": {
+   "LOD0": 12,
+   "can_carbine": 1640,
+   "can_rifle": 1640,
+   "can_smg": 1640,
+   "can_pistol": 1640,
+   "laser_carbine": 880,
+   "laser_smg": 1044,
+   "laser_rifle": 1446,
+   "laser_lmg": 906,
+   "laser_dmr": 876,
+   "mag_carbine": 462,
+   "mag_rifle": 462,
+   "mag_smg": 590,
+   "mag_dmr": 590,
+   "mag_lmg": 1116,
+   "mag_pistol": 362,
+   "LOD1": 12,
+   "can_carbine_LOD1": 174,
+   "can_rifle_LOD1": 174,
+   "can_smg_LOD1": 174,
+   "can_pistol_LOD1": 174,
+   "laser_carbine_LOD1": 30,
+   "laser_smg_LOD1": 30,
+   "laser_rifle_LOD1": 134,
+   "laser_lmg_LOD1": 30,
+   "laser_dmr_LOD1": 30,
+   "mag_carbine_LOD1": 50,
+   "mag_rifle_LOD1": 50,
+   "mag_smg_LOD1": 50,
+   "mag_dmr_LOD1": 50,
+   "mag_lmg_LOD1": 86,
+   "mag_pistol_LOD1": 22
+  }
+ },
  "frag": {
   "length": 0.0718,
   "sockets": {
@@ -281,6 +326,67 @@
    "LOD1": 982,
    "bolt_LOD1": 32,
    "mag_LOD1": 165
+  }
+ },
+ "magnum": {
+  "length": 0.2804,
+  "sockets": {
+   "muzzle": [
+    0.0,
+    0.055,
+    0.215
+   ],
+   "sight": [
+    0.0,
+    0.0856,
+    -0.044
+   ],
+   "support": [
+    0.0,
+    -0.014,
+    0.027
+   ],
+   "butt": [
+    0.0,
+    0.055,
+    -0.054
+   ],
+   "eject": [
+    -0.014,
+    0.071,
+    0.05
+   ],
+   "mag_grip": [
+    0.0,
+    -0.074,
+    -0.019
+   ]
+  },
+  "pivots": {
+   "mag": [
+    0.0,
+    -0.01,
+    -0.003
+   ],
+   "bolt": [
+    0.0,
+    0.055,
+    0.0
+   ]
+  },
+  "boltTravel": 0.044,
+  "magAxis": [
+   0,
+   -0.965,
+   -0.26
+  ],
+  "tris": {
+   "LOD0": 3074,
+   "bolt": 1506,
+   "mag": 324,
+   "LOD1": 324,
+   "bolt_LOD1": 62,
+   "mag_LOD1": 22
   }
  },
  "pistol": {
@@ -519,6 +625,73 @@
    "LOD1": 331,
    "lever_LOD1": 52,
    "pin_LOD1": 84
+  }
+ },
+ "sniper": {
+  "length": 1.1722,
+  "sockets": {
+   "muzzle": [
+    0.0,
+    0.084,
+    0.83
+   ],
+   "sight": [
+    0.0,
+    0.158,
+    -0.066
+   ],
+   "support": [
+    0.0,
+    0.044,
+    0.27
+   ],
+   "butt": [
+    0.0,
+    0.034,
+    -0.341
+   ],
+   "eject": [
+    -0.019,
+    0.09,
+    0.108
+   ],
+   "mag_grip": [
+    0.0,
+    -0.01,
+    0.134
+   ]
+  },
+  "pivots": {
+   "mag": [
+    0.0,
+    0.05,
+    0.132
+   ],
+   "bolt": [
+    0.0,
+    0.084,
+    0.04
+   ],
+   "charge": [
+    -0.05,
+    0.064,
+    -0.05
+   ]
+  },
+  "boltTravel": 0.095,
+  "magAxis": [
+   0,
+   -1,
+   -0.02
+  ],
+  "sightZoom": 8,
+  "tris": {
+   "LOD0": 14528,
+   "bolt": 888,
+   "mag": 554,
+   "LOD1": 1330,
+   "bolt_LOD1": 210,
+   "mag_LOD1": 50
   }
  }
 }
