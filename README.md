@@ -19,12 +19,9 @@ Work in progress. This repository holds only the playable game, not its source c
 | Q, E, V | lean left, lean right, swap shoulder |
 | R, B, 1, 2 | reload, fire mode, main weapon, second weapon |
 | G, H | grenade, smoke (let go to throw) |
-| 3, 4 | beside ammunition crates: buy a grenade (500 cash), a smoke grenade (200) |
-| F | hold: help the wounded, repair. Tap: pull a wounded comrade, tank in, out |
+| F | hold: help the wounded, repair. Tap: tank in, out |
 | X, N | send the squad where you look, call it back |
 | M, Tab, Esc | map, scoreboard, pause and settings |
-
-Every point is also cash: buy better guns, armour and grenades when you deploy. Crouch or lie down out of a sprint to slide.
 
 In a tank: 1 is the driver with the cannon, 2 the roof gun.
 
