@@ -1,6 +1,6 @@
 # Dustline
 
-Third-person 20 v 20 battle in a desert town, with tanks, in the browser. You and 19 comrades against 20; everybody but you is a bot.
+Third-person 20 v 20 battle in a desert town, with tanks, in the browser. You and 19 comrades against 20; everybody but you is a bot. Each round has another light, drawn at random: low sun, dust storm or dawn. The menu can keep one of them.
 
 **Play: https://karmiphuc.github.io/fps-dustline/**
 

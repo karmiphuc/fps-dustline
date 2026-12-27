@@ -1,0 +1,39 @@
+{
+ "sunAzimuthDeg": 128.0,
+ "sunElevDeg": 34.0,
+ "sunDir": [
+  0.6533,
+  0.5592,
+  -0.5104
+ ],
+ "exposureHint": 1.1286,
+ "skyIrradiance": [
+  3.1908,
+  2.3946,
+  1.458
+ ],
+ "sunIrradiance": [
+  0.62,
+  0.5,
+  0.34
+ ],
+ "horizonColor": [
+  0.6409,
+  0.4792,
+  0.2911
+ ],
+ "dustAway": [
+  0.545,
+  0.405,
+  0.245
+ ],
+ "dustSun": [
+  0.075,
+  0.058,
+  0.036
+ ],
+ "dustG": 0.55,
+ "cloudTopDeg": 62.0,
+ "detail": 1.2,
+ "note": "made by art/world/moods.py; source: made there, no picture. clouds.webp: red = brighter, green = warmer than sky_2k.hdr, log2, +-detail/2"
+}

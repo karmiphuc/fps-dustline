@@ -1,0 +1,39 @@
+{
+ "sunAzimuthDeg": 138.0,
+ "sunElevDeg": 12.0,
+ "sunDir": [
+  0.6545,
+  0.2079,
+  -0.7269
+ ],
+ "exposureHint": 1.38,
+ "skyIrradiance": [
+  1.0741,
+  1.2559,
+  1.4088
+ ],
+ "sunIrradiance": [
+  6.8,
+  4.75,
+  2.75
+ ],
+ "horizonColor": [
+  0.7278,
+  0.5873,
+  0.4391
+ ],
+ "dustAway": [
+  0.27,
+  0.265,
+  0.26
+ ],
+ "dustSun": [
+  0.128,
+  0.09,
+  0.05
+ ],
+ "dustG": 0.72,
+ "cloudTopDeg": 62.0,
+ "detail": 1.6,
+ "note": "made by art/world/moods.py; source: polyhaven:hilly_terrain_01_puresky CC0. clouds.webp: red = brighter, green = warmer than sky_2k.hdr, log2, +-detail/2"
+}

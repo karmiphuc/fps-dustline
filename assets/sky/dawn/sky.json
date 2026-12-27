@@ -1,0 +1,39 @@
+{
+ "sunAzimuthDeg": 112.0,
+ "sunElevDeg": 20.0,
+ "sunDir": [
+  0.8713,
+  0.342,
+  -0.352
+ ],
+ "exposureHint": 3.9722,
+ "skyIrradiance": [
+  0.4844,
+  0.6892,
+  1.0974
+ ],
+ "sunIrradiance": [
+  0.34,
+  0.335,
+  0.37
+ ],
+ "horizonColor": [
+  0.2285,
+  0.2387,
+  0.2736
+ ],
+ "dustAway": [
+  0.1,
+  0.138,
+  0.195
+ ],
+ "dustSun": [
+  0.07,
+  0.055,
+  0.043
+ ],
+ "dustG": 0.6,
+ "cloudTopDeg": 62.0,
+ "detail": 1.6,
+ "note": "made by art/world/moods.py; source: polyhaven:qwantani_dusk_1_puresky CC0. clouds.webp: red = brighter, green = warmer than sky_2k.hdr, log2, +-detail/2"
+}
